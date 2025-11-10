@@ -1,0 +1,7 @@
+# Ignore environment files
+.env
+.idea/
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
